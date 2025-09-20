@@ -1,0 +1,65 @@
+@import 'tailwindcss';
+
+@layer base {
+    * {
+        margin: 0;
+        padding: 0;
+        box-sizing: border-box;
+    }
+}
+
+/* Register font face */
+@font-face {
+    font-family: 'Aeonik';
+    src: url('/fonts/Aeonik-Light.otf') format('opentype');
+    font-weight: 300;
+    font-style: normal;
+    font-display: swap;
+}
+
+@font-face {
+    font-family: 'Aeonik';
+    src: url('/fonts/Aeonik-Regular.otf') format('opentype');
+    font-weight: 400;
+    font-style: normal;
+    font-display: swap;
+}
+
+@font-face {
+    font-family: 'Aeonik';
+    src: url('/fonts/Aeonik-Medium.otf') format('opentype');
+    font-weight: 500;
+    font-style: normal;
+    font-display: swap;
+}
+
+@font-face {
+    font-family: 'Aeonik';
+    src: url('/fonts/Aeonik-Bold.otf') format('opentype');
+    font-weight: 700;
+    font-style: normal;
+    font-display: swap;
+}
+
+@theme {
+    --color-brand-primary: #f05374;
+    --color-brand-secondary: #ffffff;
+    --color-brand-third: #a1dde2;
+    --color-brand-gradient: linear-gradient(90deg, #F84B69_0%, #F57D99_100%);
+    --color-text-primary: #4c4946;
+    --color-text-secondary: #ffffff;
+    --color-background-light: #ffffff;
+
+    --font-sans: 'Aeonik', sans-serif;
+}
+
+/* Default body style */
+body {
+    @apply font-sans text-text-primary bg-background-light antialiased;
+    background-image: url('/assets/images/background-app-2.png');
+    background-repeat: no-repeat;
+    background-size: cover;
+    background-position: center;
+    height: 100vh;
+    width: 100vw;
+}
